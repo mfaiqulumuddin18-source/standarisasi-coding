@@ -1,1 +1,5 @@
-module.exports = { singleQuote: true, semi: true };
+module.exports = {
+  singleQuote: true,
+  semi: true,
+  endOfLine: 'auto'
+};
