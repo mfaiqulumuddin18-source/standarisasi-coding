@@ -30,7 +30,10 @@ class ShoppingCart {
     if (discount < 0 || discount > 1) {
       throw new Error('Invalid discount');
     }
-    const subtotal = this.items.reduce((sum, i) => sum + i.price * i.quantity, 0);
+    const subtotal = this.items.reduce(
+      (sum, i) => sum + i.price * i.quantity,
+      0,
+    );
     return Math.round(subtotal * (1 - discount));
   }
 
