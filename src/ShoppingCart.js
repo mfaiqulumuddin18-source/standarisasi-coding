@@ -1,3 +1,5 @@
+const unusedVar = 123;
+
 class ShoppingCart {
   constructor() {
     this.items = [];
